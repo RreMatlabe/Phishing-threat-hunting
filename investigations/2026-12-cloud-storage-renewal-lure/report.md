@@ -5,7 +5,7 @@
 | Date received | 2026-12-02 (Date header 18:01:40 +0100; accepted by Gmail 09:14:14 PST, after 754 s) |
 | Date analysed | 2026-12-07 |
 | Classification | Phishing, payment/credential harvesting **(assessed from lure theme; final page not observed)** |
-| Analyst | _your name or GitHub handle_ |
+| Analyst | RreMatlabe |
 | Status | Reported to Google Cloud (2026-12-07). Follow-up check pending. |
 
 > **Handling:** all URLs, domains and IPs are defanged (`hxxps://example[.]com`). Do not visit them from a normal host or browser.
@@ -87,7 +87,7 @@ Boundary lines and part headers were removed before decoding. Declared charset v
 
   The unsubscribe and opt-out links lead to the lure page, not to an opt-out.
 - **Hidden `<object style="display:none;">` (part 2, observed):** filler paragraphs from unrelated fiction and travel text, plus the recipient username joined to a tracking-parameter string, which looks like a template merge leftover (hypothesis).
-- **Padding (part 3, observed):** the same filler plus two blocks of `?` followed by a non-breaking space (U+00A0) repeated 30+ times each (exact count per block: _fill in_). The style attribute is written `style"..."` without `=`, so the intended `font-size:1px; opacity:0` hiding probably does not take effect in a strict parser (hypothesis). Purpose: dilute spam scoring (assessed).
+- **Padding (part 3, observed):** the same filler plus two blocks of `?` followed by a non-breaking space (U+00A0) repeated 61 times in each block. The style attribute is written `style"..."` without `=`, so the intended `font-size:1px; opacity:0` hiding probably does not take effect in a strict parser (hypothesis). Purpose: dilute spam scoring (assessed).
 - **Overlap (observed):** three of the four filler paragraphs in part 3 also appear in part 2. This suggests a shared template drawing on a filler pool (hypothesis; one sample).
 
 ### 5.4 Staging and infrastructure
