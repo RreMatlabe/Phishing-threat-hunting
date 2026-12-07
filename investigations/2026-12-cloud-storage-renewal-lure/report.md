@@ -99,7 +99,7 @@ Boundary lines and part headers were removed before decoding. Declared charset v
 - Assessed: Turnstile is used to keep automated scanners from reaching the next stage, and the Google domain reputation helps the link pass mail filters.
 - The hostname-level "malicious verdicts" for `storage.googleapis[.]com` are not evidence about this bucket and are not used here.
 
-**Stage 2: `hmdv3[.]gogomailbali[.]eu[.]org` (observed, my urlscan scan 2026-12-07 07:51 UTC):**
+**Stage 2: `hmdv3[.]gogomailbali[.]eu[.]org` (observed, my urlscan scan 2026-12-07 12:30 UTC):**
 - Resolves to `208[.]89[.]219[.]149` (AS62904 Eonix Corporation, US). HTTP 307 to HTTPS. TLS certificate issued by "YR2" on 2026-12-05, valid 3 months.
 - Page title "Home", content "Welcome... website coming soon" with an email input. urlscan verdict: no classification. Google Safe Browsing: no classification.
 - urlscan hostname age: first seen 4 days earlier, last seen 1 day earlier. The apex `gogomailbali[.]eu[.]org` does not resolve; urlscan shows it first seen over 2 years ago, last seen 11 days earlier.
