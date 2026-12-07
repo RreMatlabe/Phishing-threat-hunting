@@ -172,8 +172,8 @@ Heuristic (assessed): From domain not resolving to a real TLD, plus SPF pass and
 ## 9. Response and reporting
 | Date | Party | Action | Reference / outcome |
 |---|---|---|---|
-| 2026-12-07 | Google Cloud abuse | Reported the bucket object with ETag, generation, email evidence | Case reference: _fill in_ |
-| 2026-12-14 (planned) | n/a | Re-check whether the bucket object returns 404 | _fill in_ |
+| 2026-12-07 | Google Cloud abuse | Reported the bucket object with ETag, generation, email evidence | No reference issued (web form) |
+| 2026-12-14 (planned) | Self (re-check) | Re-check whether the bucket object returns 404 | Pending |
 
 I chose not to file additional reports (Cloudflare, registry, hosting provider) for this sample.
 
