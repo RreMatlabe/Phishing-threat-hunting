@@ -1,0 +1,31 @@
+type,indicator,role,confidence,source,notes
+ipv4,193[.]32[.]163[.]34,sending host,high,email headers / VirusTotal,AS396073 Majestic Hosting Solutions; VT 0/92 on 2026-12-06
+ipv4,208[.]89[.]219[.]149,stage 2 host (hmdv3),high,urlscan 2026-12-07 / VirusTotal,AS62904 Eonix; also resolves hmd and hmdv2
+ipv4,104[.]140[.]84[.]6,shared resolution (hmd; short),medium,VirusTotal passive DNS,shared hosting possible
+ipv4,161[.]38[.]202[.]170,forged Received header (substack),n/a,email headers,not attacker infrastructure; do not block
+ipv4,199[.]59[.]150[.]93,forged Received header (twitter),n/a,email headers,not attacker infrastructure; do not block
+domain,one[.]bss0006[.]hsbcunilever[.]biz[.]ua,envelope-from (SPF pass),high,email headers,disposable subdomain
+domain,hsbcunilever[.]biz[.]ua,parent of sender subdomain,medium,email headers / VirusTotal,VT 0/93; Sophos dynamic dns and isp sites
+domain,364[.]4662[.]UkgR[.]one[.]bss0006[.]hsbcunilever[.]biz[.]ua,DKIM d= domain,high,DKIM-Signature,per-campaign sending subdomain (hypothesis)
+domain,hdtls[.]gpp,From and Message-ID domain,high,email headers,invalid TLD
+domain,pkfskfv[.]com,List-Unsubscribe / List-Archive domain,medium,email headers,not seen in body links
+domain,gogomailbali[.]eu[.]org,campaign parent domain,high,VirusTotal / urlscan,Sophos phishing and fraud; apex does not resolve; Cloudflare NS; Zoho MX
+domain,hmdv3[.]gogomailbali[.]eu[.]org,stage 2 host,high,urlscan 2026-12-07 / VirusTotal,live; placeholder page observed
+domain,hmdv2[.]gogomailbali[.]eu[.]org,sibling subdomain,medium,VirusTotal passive DNS,VT 8/92
+domain,hmd[.]gogomailbali[.]eu[.]org,sibling subdomain,medium,VirusTotal passive DNS,
+domain,allhmd[.]gogomailbali[.]eu[.]org,sibling subdomain,low,VirusTotal passive DNS,
+domain,allimn[.]gogomailbali[.]eu[.]org,sibling subdomain,low,VirusTotal passive DNS,
+domain,allass[.]gogomailbali[.]eu[.]org,sibling subdomain,low,VirusTotal passive DNS,
+domain,strow[.]gogomailbali[.]eu[.]org,sibling subdomain,low,VirusTotal passive DNS,
+domain,short[.]gogomailbali[.]eu[.]org,sibling subdomain,low,VirusTotal passive DNS,VT 2/92
+domain,ass0005[.]gogomailbali[.]eu[.]org,sibling subdomain,low,VirusTotal passive DNS,naming parallel to bss0006 (hypothesis)
+url,hxxps://storage[.]googleapis[.]com/hmdbox/hmd_v3[.]html,stage 1 page (fake Cloudflare Turnstile check),high,email body / VirusTotal,VT 5/91 on 2026-04-19; do not block the whole googleapis.com domain
+url,hxxp://hmdv3[.]gogomailbali[.]eu[.]org/,stage 2 destination,high,VirusTotal link data / urlscan,placeholder page on 2026-12-07
+email,alert-364-4662@hdtls[.]gpp,From address,high,email headers,invalid TLD
+email,alert-3270@hdtls[.]gpp,Message-ID,medium,email headers,pattern alert-NNNN@hdtls[.]gpp
+hash,58c3d14a8825c846df68568ff9ef6bc4,ETag / MD5 of hmd_v3.html,high,VirusTotal HTTP headers,object last-modified 2026-03-10 07:30:21 GMT; generation 1773127821847576
+other,0x4AAAAAAAWyD8kIgIxaOYq5,Cloudflare Turnstile sitekey on fake page,medium,VirusTotal network requests,pivot for urlscan search
+other,CLDSTRG-69357742,fake subscription ID,medium,email body,matches Feedback-ID post-69357742
+other,pid=36713_md&uid=2&vid=2956071&ofid=397&lid=364&cid=4662,tracking parameters,medium,email body and headers,lid and cid match DKIM subdomain labels 364 and 4662
+tls,38a768eebc3b9699a64ab4e49f049e7e9341fd12,cert CN=us1[.]freew[.]org on sending IP,low,VirusTotal,expired 2026-02-27
+jarm,00000000000000000042d42d0000009535d5979f591ae8e547c5e5743e5b64,TLS fingerprint of sending IP,low,VirusTotal,
